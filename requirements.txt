@@ -1,0 +1,6 @@
+ttkbootstrap==1.10.1
+pyodbc==5.3.0
+pandas==2.2.0
+matplotlib==3.8.4
+python-barcode==0.15.1
+Pillow==10.2.0
